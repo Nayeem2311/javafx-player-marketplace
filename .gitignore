@@ -1,0 +1,14 @@
+﻿# Build output & compiled classes
+target/
+out/
+*.class
+
+# IDE & editor files
+.idea/
+*.iml
+.vscode/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log

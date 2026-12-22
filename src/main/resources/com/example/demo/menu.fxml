@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="648.0" prefWidth="1014.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.MenuController">
+    <children>
+        <ImageView fitHeight="664.0" fitWidth="1020.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@bck.jpg" />
+            </image>
+        </ImageView>
+        <ImageView fitHeight="664.0" fitWidth="688.0" layoutY="-1.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@th.jpg" />
+            </image>
+        </ImageView>
+        <Button fx:id="Searchbutton" layoutX="723.0" layoutY="248.0" mnemonicParsing="false" onAction="#SearchAction" prefHeight="46.0" prefWidth="242.0" style="-fx-background-color: #ffffff;" text="Search">
+            <font>
+                <Font name="System Bold Italic" size="21.0" />
+            </font>
+        </Button>
+        <Button fx:id="Addbutton" layoutX="723.0" layoutY="332.0" mnemonicParsing="false" onAction="#AddAction" prefHeight="46.0" prefWidth="242.0" style="-fx-background-color: #ffffff;" text="Add Players">
+            <font>
+                <Font name="System Bold Italic" size="21.0" />
+            </font>
+        </Button>
+        <Button fx:id="exit" layoutX="727.0" layoutY="524.0" mnemonicParsing="false" onAction="#exitaction" prefHeight="46.0" prefWidth="242.0" style="-fx-background-color: #ffffff;" text="Exit">
+            <font>
+                <Font name="System Bold Italic" size="21.0" />
+            </font>
+        </Button>
+        <Label layoutX="744.0" layoutY="46.0" prefHeight="162.0" prefWidth="242.0" text="DATABASE">
+            <font>
+                <Font name="System Bold Italic" size="36.0" />
+            </font>
+        </Label>
+      <Label layoutX="710.0" layoutY="42.0" prefHeight="85.0" prefWidth="201.0" text="PLAYERS'">
+         <font>
+            <Font name="System Bold Italic" size="36.0" />
+         </font>
+      </Label>
+      <Button fx:id="countrywiseplayer" layoutX="725.0" layoutY="426.0" mnemonicParsing="false" onAction="#Countrywiseplayer" prefHeight="46.0" prefWidth="242.0" style="-fx-background-color: #ffffff;" text="Country-Wise Player">
+         <font>
+            <Font name="System Bold Italic" size="21.0" />
+         </font>
+      </Button>
+    </children>
+</AnchorPane>

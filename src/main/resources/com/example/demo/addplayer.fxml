@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="668.0" prefWidth="1051.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.AddplayerController">
+   <children>
+      <ImageView fitHeight="668.0" fitWidth="680.0" layoutX="-42.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Player.png" />
+         </image>
+      </ImageView>
+      <TextField fx:id="Name" layoutX="692.0" layoutY="100.0" prefHeight="40.0" prefWidth="303.0" promptText="Name">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="Country" layoutX="692.0" layoutY="162.0" prefHeight="40.0" prefWidth="303.0" promptText="Country">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="Age" layoutX="692.0" layoutY="223.0" prefHeight="40.0" prefWidth="133.0" promptText="Age">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="Height" layoutX="853.0" layoutY="223.0" prefHeight="40.0" prefWidth="141.0" promptText="Height">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="Club" layoutX="692.0" layoutY="279.0" prefHeight="40.0" prefWidth="303.0" promptText="Club">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="Position" layoutX="692.0" layoutY="334.0" prefHeight="40.0" prefWidth="303.0" promptText="Position">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="JerseyNumber" layoutX="692.0" layoutY="392.0" prefHeight="40.0" prefWidth="303.0" promptText="Jersey Number">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="WeeklySalary" layoutX="692.0" layoutY="449.0" prefHeight="40.0" prefWidth="303.0" promptText="Weekly Salary">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </TextField>
+      <Button fx:id="Addbutton" layoutX="692.0" layoutY="524.0" mnemonicParsing="false" onAction="#Addbuttonaction" prefHeight="29.0" prefWidth="95.0" text="Add">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="Resetbutton" layoutX="899.0" layoutY="524.0" mnemonicParsing="false" onAction="#Resetbuttonaction" prefHeight="29.0" prefWidth="95.0" text="Reset">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="Backbutton" layoutX="899.0" layoutY="23.0" mnemonicParsing="false" onAction="#Backbuttonaction" prefHeight="32.0" prefWidth="95.0" text="Back">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Button>
+      <Label fx:id="Success" layoutX="692.0" layoutY="583.0" prefHeight="59.0" prefWidth="303.0">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font></Label>
+   </children>
+</AnchorPane>
